@@ -1,0 +1,19 @@
+[
+    {
+        "id": 67,
+        "nombre": "machoke",
+        "tipos": [
+            "fighting"
+        ],
+        "altura_m": 1.5,
+        "peso_kg": 70.5,
+        "estadisticas": {
+            "hp": 80,
+            "attack": 100,
+            "defense": 70,
+            "special-attack": 50,
+            "special-defense": 60,
+            "speed": 45
+        }
+    }
+]

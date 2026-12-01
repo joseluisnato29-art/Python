@@ -1,0 +1,427 @@
+[
+{
+    "tipo": "titulo",
+    "contenido": "The future of cloud and AI, live from re:Invent",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Your front-row seat to every keynote, on demand",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "What's new at re:Invent 2026",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Build and ship full-stack apps in minutes",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "AI for the whole company, not just engineers",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "From startups to global brands, leaders reinvent their industries on AWS",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "DoorDash optimizes physical AI on AWS to deliver your local orders",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Volkswagen Group of America reshapes digital vehicle ownership beyond the connected car with AWS",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Disney Imagineering brings to life characters that think for themselves with AWS",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Odyssey scales world models for physical AI on AWS",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Cox Automotive powers AI-first company with data foundation on AWS",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Take the next leap forward",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Your next big idea starts with AWS",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Turn re:Invent inspiration into expertise",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Learn",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Resources",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Developers",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Help",
+    "url": "https://aws.amazon.com/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Skip to main content",
+    "destino": "https://aws.amazon.com/#aws-page-content-main"
+},
+{
+    "tipo": "enlace",
+    "texto": "Contact us",
+    "destino": "https://aws.amazon.com/contact-us/?nc2=h_ut_cu"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Marketplace",
+    "destino": "https://aws.amazon.com/marketplace?nc2=h_utmp"
+},
+{
+    "tipo": "enlace",
+    "texto": "Create account",
+    "destino": "https://signin.aws.amazon.com/signup?request_type=builderId"
+},
+{
+    "tipo": "enlace",
+    "texto": "News & announcements",
+    "destino": "https://aws.amazon.com/new/?nc2=h_dsc_new"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS blog",
+    "destino": "https://aws.amazon.com/blogs/?nc2=h_dsc_blg"
+},
+{
+    "tipo": "enlace",
+    "texto": "Why AWS",
+    "destino": "https://aws.amazon.com/what-is-aws/?nc2=h_dsc_aa_wtaws"
+},
+{
+    "tipo": "enlace",
+    "texto": "Getting Started",
+    "destino": "https://aws.amazon.com/getting-started/?nc2=h_dsc_aa_gs"
+},
+{
+    "tipo": "enlace",
+    "texto": "Security",
+    "destino": "https://aws.amazon.com/security/?nc2=h_dsc_aa_sec"
+},
+{
+    "tipo": "enlace",
+    "texto": "Compliance",
+    "destino": "https://aws.amazon.com/compliance/?nc2=h_dsc_aa_cmp"
+},
+{
+    "tipo": "enlace",
+    "texto": "Trust Center",
+    "destino": "https://aws.amazon.com/trust-center/?nc2=h_dsc_aa_trc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sustainability",
+    "destino": "https://aws.amazon.com/sustainability/?nc2=h_dsc_aa_sus"
+},
+{
+    "tipo": "enlace",
+    "texto": "Our Impact",
+    "destino": "https://aws.amazon.com/about-aws/our-impact/?nc2=h_dsc_aa_imp"
+},
+{
+    "tipo": "enlace",
+    "texto": "Global Infrastructure",
+    "destino": "https://aws.amazon.com/about-aws/global-infrastructure/?nc2=h_dsc_aa_gi"
+},
+{
+    "tipo": "enlace",
+    "texto": "Careers",
+    "destino": "https://www.amazon.jobs/content/en/teams/amazon-web-services/?nc2=h_dsc_aa_car"
+},
+{
+    "tipo": "enlace",
+    "texto": "Browse all products",
+    "destino": "https://aws.amazon.com/products/?nc2=h_prod"
+},
+{
+    "tipo": "enlace",
+    "texto": "Browse all products",
+    "destino": "https://aws.amazon.com/products/?nc2=h_prod_fs_prod"
+},
+{
+    "tipo": "enlace",
+    "texto": "Browse all announcements",
+    "destino": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates?trk=0cf32fb1-f9ce-4657-a2c6-3e24f2c2308b"
+},
+{
+    "tipo": "enlace",
+    "texto": "Discover AWS Amplify",
+    "destino": "https://aws.amazon.com/amplify/?hp=rei-26-ln&trk=e9e8796d-69cf-4b57-83b5-9a0a786758e5"
+},
+{
+    "tipo": "enlace",
+    "texto": "Explore Kiro",
+    "destino": "https://kiro.dev/?hp=rei-26-ln&trk=0669399c-636d-4816-8d02-084a7a785549"
+},
+{
+    "tipo": "enlace",
+    "texto": "Explore Kiro",
+    "destino": "https://kiro.dev/?hp=rei-26-ln&trk=98e45bf5-f3d0-4ae8-a7ab-8dfd6daa4474"
+},
+{
+    "tipo": "enlace",
+    "texto": "Explore Kiro",
+    "destino": "https://kiro.dev/?hp=rei-26-ln&trk=6e7a926e-474d-40d2-8e12-0419c3b0676b"
+},
+{
+    "tipo": "enlace",
+    "texto": "Browse all announcements",
+    "destino": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates?trk=0cf32fb1-f9ce-4657-a2c6-3e24f2c2308b"
+},
+{
+    "tipo": "enlace",
+    "texto": "Learn what Quick can do",
+    "destino": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?trk=db3135cd-ad94-4818-ab89-9e9dc00dfa8d"
+},
+{
+    "tipo": "enlace",
+    "texto": "Read the blog",
+    "destino": "https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities?trk=00c3d5ec-efb4-4d69-8093-a4606b637821"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get started with AWS FDE",
+    "destino": "https://aws.amazon.com/professional-services/forward-deployed-engineering/?hp=rei-26-ln&trk=f212db1b-a2f3-45eb-b36e-a6f445931cc1"
+},
+{
+    "tipo": "enlace",
+    "texto": "View more stories",
+    "destino": "https://aws.amazon.com/solutions/case-studies/innovators/?hp=rei-26-cs"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sign in",
+    "destino": "https://signin.aws.amazon.com/signup?request_type=builderId&sc_icampaign=hp-rei-26-ns&sc_ichannel=ha&trk=a3c4a4e5-2749-4d31-bde5-8797858876c6"
+},
+{
+    "tipo": "enlace",
+    "texto": "Start learning",
+    "destino": "https://aws.amazon.com/training/?sc_icampaign=hp-rei-26-ns-train&sc_ichannel=ha&trk=a3c4a4e5-2749-4d31-bde5-8797858876c6"
+},
+{
+    "tipo": "enlace",
+    "texto": "Create an AWS account",
+    "destino": "https://signin.aws.amazon.com/signup?request_type=builderId"
+},
+{
+    "tipo": "enlace",
+    "texto": "What Is AWS?",
+    "destino": "https://aws.amazon.com/what-is-aws/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "What Is Cloud Computing?",
+    "destino": "https://aws.amazon.com/what-is-cloud-computing/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "What Is Agentic AI?",
+    "destino": "https://aws.amazon.com/what-is/agentic-ai/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Cloud Computing Concepts Hub",
+    "destino": "https://aws.amazon.com/what-is/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Cloud Security",
+    "destino": "https://aws.amazon.com/security/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "What's New",
+    "destino": "https://aws.amazon.com/new/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Blogs",
+    "destino": "https://aws.amazon.com/blogs/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Press Releases",
+    "destino": "https://press.aboutamazon.com/aws"
+},
+{
+    "tipo": "enlace",
+    "texto": "Careers",
+    "destino": "https://www.amazon.jobs/content/en/teams/amazon-web-services/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Getting Started",
+    "destino": "https://aws.amazon.com/getting-started/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Training",
+    "destino": "https://aws.amazon.com/training/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Trust Center",
+    "destino": "https://aws.amazon.com/trust-center/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Solutions Library",
+    "destino": "https://aws.amazon.com/solutions/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Architecture Center",
+    "destino": "https://aws.amazon.com/architecture/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Product and Technical FAQs",
+    "destino": "https://aws.amazon.com/faqs/?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Analyst Reports",
+    "destino": "https://aws.amazon.com/resources/analyst-reports/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Partners",
+    "destino": "https://aws.amazon.com/partners/work-with-partners/?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Builder Center",
+    "destino": "https://builder.aws.com/?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "SDKs & Tools",
+    "destino": "https://builder.aws.com/build/tools?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": ".NET on AWS",
+    "destino": "https://builder.aws.com/content/2zSx6gTiseJULEcqQFXqm3pzJoW/aws-tools-and-resources-net?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Python on AWS",
+    "destino": "https://builder.aws.com/content/2zYQkMbmrsxHPtT89s3teyKJh79/aws-tools-and-resources-python?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Java on AWS",
+    "destino": "https://builder.aws.com/content/2zZDrpGNFIOPAOT9PXifxnumRUC/aws-tools-and-resources-java?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "PHP on AWS",
+    "destino": "https://builder.aws.com/content/2zYR2daUzavSaUwnAI9X92Q1tfd/aws-tools-and-resources-php?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "JavaScript on AWS",
+    "destino": "https://builder.aws.com/content/2zYRIN2NxZTNLhwP9ZyaiJBEWrI/aws-tools-and-resources-javascript?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Contact Us",
+    "destino": "https://aws.amazon.com/contact-us/?nc1=f_m"
+},
+{
+    "tipo": "enlace",
+    "texto": "File a Support Ticket",
+    "destino": "https://console.aws.amazon.com/support/home/?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS re:Post",
+    "destino": "https://repost.aws/?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Knowledge Center",
+    "destino": "https://repost.aws/knowledge-center?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Support Overview",
+    "destino": "https://aws.amazon.com/premiumsupport/?nc1=f_dr"
+},
+{
+    "tipo": "enlace",
+    "texto": "AWS Accessibility",
+    "destino": "https://aws.amazon.com/accessibility/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Legal",
+    "destino": "https://aws.amazon.com/legal/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Event Code of Conduct",
+    "destino": "https://aws.amazon.com/codeofconduct/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Event Terms & Conditions",
+    "destino": "https://aws.amazon.com/events/terms/?nc1=f_cc"
+},
+{
+    "tipo": "enlace",
+    "texto": "Privacy",
+    "destino": "https://aws.amazon.com/privacy/?nc1=f_pr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Site terms",
+    "destino": "https://aws.amazon.com/terms/?nc1=f_pr"
+},
+{
+    "tipo": "enlace",
+    "texto": "Your Privacy Choices",
+    "destino": "https://aws.amazon.com/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Cookie Preferences",
+    "destino": "https://aws.amazon.com/"
+}
+]
